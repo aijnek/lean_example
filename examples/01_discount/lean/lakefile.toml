@@ -1,0 +1,14 @@
+name = "discountspec"
+version = "0.1.0"
+defaultTargets = ["gen_oracle"]
+
+[[lean_lib]]
+name = "Spec"
+
+[[lean_exe]]
+name = "gen_oracle"
+root = "GenOracle"
+
+[[lean_exe]]
+name = "gen_docs"
+root = "GenDocs"

@@ -1,0 +1,20 @@
+[project]
+name = "lean-example"
+version = "0.1.0"
+description = "自然言語仕様 → Lean 形式仕様 → Python 実装 の学習用サンプル"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["examples/01_discount/python/src", "examples/02_midpoint/python/src",
+              "examples/03_allocation/python/src", "examples/04_ledger/python/src",
+              "examples/05_gridkey/python/src"]
+testpaths = ["examples/01_discount/python/tests", "examples/02_midpoint/python/tests",
+             "examples/03_allocation/python/tests", "examples/04_ledger/python/tests",
+             "examples/05_gridkey/python/tests"]
+
+[dependency-groups]
+dev = [
+    "hypothesis>=6.156.7",
+    "pytest>=9.1.1",
+]

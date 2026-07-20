@@ -1,0 +1,6 @@
+name = "gridkey"
+version = "0.1.0"
+defaultTargets = ["GridKey"]
+
+[[lean_lib]]
+name = "GridKey"

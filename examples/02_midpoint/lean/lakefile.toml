@@ -1,0 +1,6 @@
+name = "midpoint"
+version = "0.1.0"
+defaultTargets = ["Midpoint"]
+
+[[lean_lib]]
+name = "Midpoint"
